@@ -1,9 +1,10 @@
-import { 
-  world,
-  CommandPermissionLevel, 
-  CustomCommandParamType, 
-  CustomCommandStatus, 
-  system } from "@minecraft/server";
+import {
+    world,
+    system,
+    Player,
+    CommandPermissionLevel,
+    CustomCommandStatus,
+} from "@minecraft/server";
 
 const messages = [
     "§c[SERVER]: §fWelcome to §6Fire Pocket Edition§f! Share the server with your friends so you're never alone on FirePE!",
@@ -34,12 +35,18 @@ system.beforeEvents.startup.subscribe(({ customCommandRegistry }) => {
             cheatsRequired: false,
         },
         (origin) => {
-            const entity = origin.sourceEntity;
-            if (!entity) return { status: CustomCommandStatus.Failure };
+            const source = origin.initiator ?? origin.sourceEntity;
+
+            if (!(source instanceof Player)) {
+                return {
+                    status: CustomCommandStatus.Failure,
+                    message: "Only players can use this command.",
+                };
+            }
 
             system.run(() => {
-                entity.teleport(
-                    { x: 540, y: 67, z: 101 },
+                source.teleport(
+                    { x: 540, y: 67, z: -101 },
                     { dimension: world.getDimension("overworld") }
                 );
             });
