@@ -1,0 +1,22 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "FirePE Behavior Pack",
+    "description": "Auto Broadcast, Spawn Command, etc.",
+    "uuid": "f50d8b2f-52c2-49ce-b0dc-c573812cc6ca",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "d74f9418-c854-49ad-94be-b133acabc96d",
+      "version": [1, 0, 0]
+    }
+  ],
+  "metadata": {
+    "authors": ["RandomMizerrr"],
+    "license": "MIT",
+    "generated_with": { "jaylydev_manifest_generator": ["1.0.0"] }
+  }
+}
