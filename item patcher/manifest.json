@@ -1,0 +1,22 @@
+{
+  "format_version": 3,
+  "header": {
+    "name": "Item Patcher",
+    "description": "Patch Invisible Bedrock, Ender Dragon Spawn Egg, and wither Spawn egg",
+    "uuid": "e16622e5-26bb-4f13-95db-37eddbd20a86",
+    "version": "1.0.0",
+    "min_engine_version": "1.26.0"
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "2b973b49-215f-4e6b-a045-8d70c802cc44",
+      "version": "1.0.0"
+    }
+  ],
+  "metadata": {
+    "authors": ["RandomMizerrr"],
+    "license": "MIT",
+    "generated_with": { "jaylydev_manifest_generator": ["1.0.0"] }
+  }
+}
