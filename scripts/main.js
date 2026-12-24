@@ -27,6 +27,9 @@ system.runInterval(() => {
 }, 20 * 60 * 3);
 
 system.beforeEvents.startup.subscribe(({ customCommandRegistry }) => {
+
+    customCommandRegistry.registerEnum("firepe:spawn");
+    
     customCommandRegistry.registerCommand(
         {
             name: "firepe:spawn",
